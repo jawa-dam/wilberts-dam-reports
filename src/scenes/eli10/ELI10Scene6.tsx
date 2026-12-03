@@ -99,7 +99,6 @@ const EndCard: React.FC = () => {
         zIndex: 50,
       }}
     >
-      {/* Floating stars */}
       {starEmojis.map((star, i) => {
         const sf = f - 20 - i * 5;
         if (sf < 0) return null;
@@ -112,7 +111,7 @@ const EndCard: React.FC = () => {
               position: "absolute",
               left: x,
               top: y,
-              fontSize: 50,
+              fontSize: 60,
               opacity: 0.6,
               transform: `rotate(${sf * 2}deg)`,
             }}
@@ -122,7 +121,6 @@ const EndCard: React.FC = () => {
         );
       })}
 
-      {/* Brand */}
       <div
         style={{
           transform: `scale(${titleScale})`,
@@ -132,7 +130,7 @@ const EndCard: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 80,
+            fontSize: 100,
             fontWeight: 900,
             fontFamily: "'Impact', 'Arial Black', sans-serif",
             background: "linear-gradient(135deg, #4ECDC4, #96E6A1, #FFE66D)",
@@ -142,11 +140,11 @@ const EndCard: React.FC = () => {
             filter: "drop-shadow(0 4px 20px rgba(78,205,196,0.4))",
           }}
         >
-          Y'ALL TOO
+          {"Y'ALL TOO"}
         </div>
         <div
           style={{
-            fontSize: 32,
+            fontSize: 44,
             fontWeight: 700,
             color: "#AAC8E8",
             fontFamily: "'Helvetica Neue', sans-serif",
@@ -158,7 +156,6 @@ const EndCard: React.FC = () => {
         </div>
       </div>
 
-      {/* Simple explanation */}
       <div
         style={{
           opacity: detailsOpacity,
@@ -168,7 +165,7 @@ const EndCard: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 42,
+            fontSize: 58,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#FFD700",
@@ -179,7 +176,7 @@ const EndCard: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 42,
+            fontSize: 58,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#96E6A1",
@@ -191,7 +188,7 @@ const EndCard: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 26,
+            fontSize: 38,
             color: "#CCDDEE",
             fontFamily: "'Helvetica Neue', sans-serif",
             fontWeight: 500,
@@ -202,7 +199,6 @@ const EndCard: React.FC = () => {
         </div>
       </div>
 
-      {/* CTA */}
       <div
         style={{
           transform: `scale(${ctaScale * ctaPulse})`,
@@ -213,14 +209,14 @@ const EndCard: React.FC = () => {
           style={{
             background: "linear-gradient(135deg, #4ECDC4, #45B7D1)",
             borderRadius: 24,
-            padding: "22px 55px",
+            padding: "24px 60px",
             display: "inline-block",
             boxShadow: "0 8px 40px rgba(78,205,196,0.4), inset 0 1px 0 rgba(255,255,255,0.2)",
           }}
         >
           <div
             style={{
-              fontSize: 40,
+              fontSize: 56,
               fontWeight: 900,
               color: "#FFFFFF",
               fontFamily: "'Impact', sans-serif",
@@ -232,7 +228,7 @@ const EndCard: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 20,
+            fontSize: 30,
             color: "#88AACC",
             marginTop: 18,
             fontFamily: "'Helvetica Neue', sans-serif",
@@ -242,7 +238,6 @@ const EndCard: React.FC = () => {
         </div>
       </div>
 
-      {/* Disclaimer */}
       <div
         style={{
           position: "absolute",
@@ -255,7 +250,7 @@ const EndCard: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 16,
+            fontSize: 24,
             color: "#667788",
             fontFamily: "'Helvetica Neue', sans-serif",
             lineHeight: 1.5,
@@ -285,7 +280,7 @@ export const ELI10Scene6: React.FC = () => {
 
       <WaterFlow />
 
-      <Wilbert animate="celebrate" scale={0.8} y={120} />
+      <Wilbert animate="celebrate" scale={1.0} y={0} />
 
       <WaterParticles count={50} startFrame={5} intensity={2} color="#4ECDC4" />
 
@@ -299,7 +294,7 @@ export const ELI10Scene6: React.FC = () => {
         <Subtitle
           text="TELL YOUR FAVORITE GROWN-UP CREATOR! Y'ALL TOO! LET'S GET THIS DAM FLOWING!"
           startFrame={15}
-          fontSize={36}
+          fontSize={52}
         />
       )}
 

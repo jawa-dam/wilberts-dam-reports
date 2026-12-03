@@ -26,16 +26,16 @@ const BookReviewScene: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 180,
+        top: 140,
         left: "50%",
         transform: `translateX(-50%) scale(${bookAppear})`,
         textAlign: "center",
       }}
     >
-      <div style={{ fontSize: 120 }}>📖</div>
+      <div style={{ fontSize: 140 }}>📖</div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 52,
           fontWeight: 800,
           color: "#DDA0DD",
           fontFamily: "'Helvetica Neue', sans-serif",
@@ -43,7 +43,7 @@ const BookReviewScene: React.FC = () => {
           marginTop: 10,
         }}
       >
-        "THIS BOOK IS SO COOL!"
+        {"\"THIS BOOK IS SO COOL!\""}
       </div>
     </div>
   );
@@ -63,25 +63,25 @@ const ForgotTheLink: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 420,
+        top: 400,
         left: "50%",
         transform: `translateX(-50%) scale(${appear})`,
         textAlign: "center",
       }}
     >
-      <div style={{ fontSize: 100, marginBottom: 10 }}>🤦</div>
+      <div style={{ fontSize: 110, marginBottom: 10 }}>🤦</div>
       <div
         style={{
           background: "rgba(255,100,100,0.2)",
           border: "3px solid #FF6B6B",
           borderRadius: 20,
-          padding: "20px 40px",
+          padding: "24px 44px",
           display: "inline-block",
         }}
       >
         <div
           style={{
-            fontSize: 38,
+            fontSize: 54,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#FF6B6B",
@@ -121,14 +121,14 @@ const FunnyReaction: React.FC = () => {
         style={{
           background: "linear-gradient(135deg, #FF6B6B, #FF4444)",
           borderRadius: 24,
-          padding: "16px 40px",
+          padding: "20px 50px",
           display: "inline-block",
           boxShadow: "0 8px 30px rgba(255,0,0,0.3)",
         }}
       >
         <div
           style={{
-            fontSize: 44,
+            fontSize: 62,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#FFF",
@@ -160,7 +160,7 @@ export const ELI10Scene5: React.FC = () => {
 
       <ScreenShake startFrame={98} intensity={15} duration={15}>
         <FunnyReaction />
-        <Wilbert animate="slam" entranceDelay={15} scale={0.7} y={160} />
+        <Wilbert animate="slam" entranceDelay={15} scale={0.9} y={0} />
       </ScreenShake>
 
       <FlashTransition startFrame={96} color="#FF6B6B" />
@@ -172,7 +172,7 @@ export const ELI10Scene5: React.FC = () => {
       <Subtitle
         text="YOU TOLD EVERYONE ABOUT THE COOLEST BOOK EVER... BUT FORGOT YOUR LINK?! BIG OOPS!"
         startFrame={60}
-        fontSize={36}
+        fontSize={50}
       />
     </AbsoluteFill>
   );
