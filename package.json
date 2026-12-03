@@ -9,6 +9,8 @@
     "render:thumbnail": "remotion still Episode001 episodes/001-creator-intervention/thumbnail.png --frame=570",
     "render:eli10": "remotion render Episode001ELI10 episodes/001-eli10/episode-001-eli10.mp4",
     "render:eli10:thumbnail": "remotion still Episode001ELI10 episodes/001-eli10/thumbnail.png --frame=640",
+    "render:wonderland": "remotion render Episode001Wonderland episodes/001-wonderland/episode-001-wonderland.mp4",
+    "render:wonderland:thumbnail": "remotion still Episode001Wonderland episodes/001-wonderland/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
