@@ -15,6 +15,8 @@
     "render:smallbiz:thumbnail": "remotion still Episode001SmallBiz episodes/001-smallbiz/thumbnail.png --frame=640",
     "render:parents": "remotion render Episode001Parents episodes/001-parents/episode-001-parents.mp4",
     "render:parents:thumbnail": "remotion still Episode001Parents episodes/001-parents/thumbnail.png --frame=640",
+    "render:college": "remotion render Episode001College episodes/001-college/episode-001-college.mp4",
+    "render:college:thumbnail": "remotion still Episode001College episodes/001-college/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
