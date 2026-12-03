@@ -17,6 +17,8 @@
     "render:parents:thumbnail": "remotion still Episode001Parents episodes/001-parents/thumbnail.png --frame=640",
     "render:college": "remotion render Episode001College episodes/001-college/episode-001-college.mp4",
     "render:college:thumbnail": "remotion still Episode001College episodes/001-college/thumbnail.png --frame=640",
+    "render:retirees": "remotion render Episode001Retirees episodes/001-retirees/episode-001-retirees.mp4",
+    "render:retirees:thumbnail": "remotion still Episode001Retirees episodes/001-retirees/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
