@@ -13,6 +13,8 @@
     "render:wonderland:thumbnail": "remotion still Episode001Wonderland episodes/001-wonderland/thumbnail.png --frame=640",
     "render:smallbiz": "remotion render Episode001SmallBiz episodes/001-smallbiz/episode-001-smallbiz.mp4",
     "render:smallbiz:thumbnail": "remotion still Episode001SmallBiz episodes/001-smallbiz/thumbnail.png --frame=640",
+    "render:parents": "remotion render Episode001Parents episodes/001-parents/episode-001-parents.mp4",
+    "render:parents:thumbnail": "remotion still Episode001Parents episodes/001-parents/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
