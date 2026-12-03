@@ -1,0 +1,78 @@
+{
+  "id": "001",
+  "title": "THE CREATOR INTERVENTION",
+  "duration": 40,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": 1,
+      "title": "THE CREATOR EMERGENCY",
+      "startTime": 0,
+      "endTime": 6,
+      "durationFrames": 180,
+      "dialogue": "STOP THE SCROLL! WE HAVE A CREATOR EMERGENCY!",
+      "sfx": ["emergency-siren", "water-explosion"],
+      "background": "dark-blue-gradient"
+    },
+    {
+      "id": 2,
+      "title": "THE UNPAID CONTENT PROBLEM",
+      "startTime": 6,
+      "endTime": 12,
+      "durationFrames": 180,
+      "dialogue": "YOU'RE MAKING VIDEOS ALL DAY... BUT WHERE'S THAT MONEY FLOWING?!",
+      "sfx": ["notifications", "sad-violin"],
+      "background": "dark-purple-gradient"
+    },
+    {
+      "id": 3,
+      "title": "THE SOLUTION",
+      "startTime": 12,
+      "endTime": 19,
+      "durationFrames": 210,
+      "dialogue": "LISTEN UP! SHARE SOMETHING PEOPLE ACTUALLY WANT. GET YOURSELF AN AFFILIATE LINK!",
+      "sfx": ["hydraulic-gate", "water-rush"],
+      "background": "dam-environment"
+    },
+    {
+      "id": 4,
+      "title": "THE 50% REVEAL",
+      "startTime": 19,
+      "endTime": 26,
+      "durationFrames": 210,
+      "dialogue": "FIFTY PERCENT COMMISSION ON ELIGIBLE SALES! NOW THAT'S WHAT I CALL A DAM GOOD FLOW!",
+      "sfx": ["impact-boom", "celebration"],
+      "background": "dam-silhouette"
+    },
+    {
+      "id": 5,
+      "title": "THE CREATOR ROAST",
+      "startTime": 26,
+      "endTime": 33,
+      "durationFrames": 210,
+      "dialogue": "YOU CAN TALK ABOUT A TOASTER FOR TWENTY MINUTES... BUT CAN'T SHARE A LINK?! CASE CLOSED!",
+      "sfx": ["gavel-slam"],
+      "background": "courtroom"
+    },
+    {
+      "id": 6,
+      "title": "THE DAM FINALE",
+      "startTime": 33,
+      "endTime": 40,
+      "durationFrames": 210,
+      "dialogue": "CREATORS! STOP POSTING FOR NOTHING. APPLY TO THE Y'ALL TOO AFFILIATE NETWORK. LET'S GET THIS DAM FLOWING!",
+      "sfx": ["water-splash", "signature-sound"],
+      "background": "dam-finale",
+      "endCard": {
+        "brand": "Y'ALL TOO AFFILIATE NETWORK",
+        "offer": "50% COMMISSION ON ELIGIBLE SALES",
+        "tagline": "SHARE KNOWLEDGE. EARN ON QUALIFYING SALES.",
+        "cta": "APPLY FOR FREE",
+        "url": "https://payhip.com/auth/register/af6affa00027ddd",
+        "disclaimer": "Approval required. Eligible products only. Terms apply."
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "wilberts-dam-reports",
+  "version": "1.0.0",
+  "description": "Wilbert's Dam Reports - Animated Studio for Y'ALL TOO Affiliate Network",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Episode001 episodes/001-creator-intervention/episode-001.mp4",
+    "render:thumbnail": "remotion still Episode001 episodes/001-creator-intervention/thumbnail.png --frame=570",
+    "build": "npm run render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.293",
+    "@remotion/player": "4.0.293",
+    "remotion": "4.0.293",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.6",
+    "typescript": "^5.8.3"
+  }
+}
