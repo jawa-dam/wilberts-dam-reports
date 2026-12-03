@@ -52,14 +52,14 @@ const StepPill: React.FC<{
     >
       <div
         style={{
-          width: 54,
-          height: 54,
+          width: 68,
+          height: 68,
           borderRadius: 16,
           background: accent,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          fontSize: 26,
+          fontSize: 32,
           fontWeight: 900,
           fontFamily: "'Helvetica Neue', sans-serif",
           color: "#FFF",
@@ -71,7 +71,7 @@ const StepPill: React.FC<{
       <div>
         <div
           style={{
-            fontSize: 28,
+            fontSize: 36,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#F0F4FF",
@@ -81,7 +81,7 @@ const StepPill: React.FC<{
         </div>
         <div
           style={{
-            fontSize: 19,
+            fontSize: 26,
             color: "#7B8FA8",
             fontFamily: "'Helvetica Neue', sans-serif",
             marginTop: 3,
@@ -125,7 +125,7 @@ export const CollegeScene3: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 32,
+            fontSize: 44,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#6B7FA0",
@@ -136,7 +136,7 @@ export const CollegeScene3: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 44,
+            fontSize: 56,
             fontWeight: 800,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#F0F4FF",
@@ -180,7 +180,7 @@ export const CollegeScene3: React.FC = () => {
         accent="#FFD600"
       />
 
-      <Wilbert animate="idle" scale={0.48} x={310} y={180} />
+      <Wilbert animate="idle" scale={0.7} x={310} y={0} />
 
       <Sequence from={45}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.15} />
@@ -189,7 +189,7 @@ export const CollegeScene3: React.FC = () => {
       <Subtitle
         text="NO RESUME. NO INTERVIEW. NO SHIFTS. JUST SHARE AND EARN."
         startFrame={128}
-        fontSize={34}
+        fontSize={50}
         color="#8BB8FF"
       />
     </AbsoluteFill>

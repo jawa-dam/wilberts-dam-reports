@@ -99,7 +99,7 @@ export const SmallBizScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 26,
+            fontSize: 32,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#6B8FA8",
@@ -110,7 +110,7 @@ export const SmallBizScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 58,
+            fontSize: 72,
             fontWeight: 800,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             background: "linear-gradient(135deg, #00C9A7, #4A90D9, #00C9A7)",
@@ -124,7 +124,7 @@ export const SmallBizScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 22,
+            fontSize: 30,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#7B9BB8",
@@ -152,7 +152,7 @@ export const SmallBizScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 32,
+            fontSize: 44,
             fontWeight: 600,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#FFD700",
@@ -163,7 +163,7 @@ export const SmallBizScene6: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="celebrate" scale={0.6} y={100} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       {/* CTA button */}
       <div
@@ -186,7 +186,7 @@ export const SmallBizScene6: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 34,
+              fontSize: 46,
               fontWeight: 800,
               color: "#0a1628",
               fontFamily: "'Helvetica Neue', Arial, sans-serif",
@@ -211,7 +211,7 @@ export const SmallBizScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 22,
+            fontSize: 28,
             color: "#7B9BB8",
             fontFamily: "'Courier New', monospace",
             letterSpacing: 1,
@@ -234,7 +234,7 @@ export const SmallBizScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 15,
+            fontSize: 22,
             color: "#4A6378",
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             lineHeight: 1.5,

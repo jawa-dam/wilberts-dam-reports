@@ -173,7 +173,7 @@ export const FreelancersScene3: React.FC = () => {
         accent="#C8B06E"
       />
 
-      <Wilbert animate="idle" scale={0.48} x={310} y={180} />
+      <Wilbert animate="idle" scale={0.7} x={310} y={0} />
 
       <Sequence from={50}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.15} />

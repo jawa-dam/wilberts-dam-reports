@@ -75,7 +75,7 @@ const NotificationBubble: React.FC<{
     >
       <div
         style={{
-          fontSize: 18,
+          fontSize: 28,
           fontWeight: 700,
           color: "#FFF",
           fontFamily: "'Helvetica Neue', sans-serif",
@@ -126,7 +126,7 @@ export const CollegeScene2: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 48,
+            fontSize: 64,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#FFFFFF",
@@ -147,7 +147,7 @@ export const CollegeScene2: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="entrance" entranceDelay={60} scale={0.6} y={200} />
+      <Wilbert animate="entrance" entranceDelay={60} scale={0.8} y={0} />
 
       <Sequence from={20}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.25} />
@@ -156,7 +156,7 @@ export const CollegeScene2: React.FC = () => {
       <Subtitle
         text="TURN SCREEN TIME INTO INCOME. SERIOUSLY."
         startFrame={90}
-        fontSize={36}
+        fontSize={52}
         color="#8BB8FF"
       />
     </AbsoluteFill>

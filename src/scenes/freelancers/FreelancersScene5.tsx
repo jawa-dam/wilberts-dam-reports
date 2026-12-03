@@ -153,7 +153,7 @@ export const FreelancersScene5: React.FC = () => {
         y={790}
       />
 
-      <Wilbert animate="idle" scale={0.42} x={340} y={235} />
+      <Wilbert animate="idle" scale={0.65} x={340} y={0} />
 
       <Sequence from={40}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.12} />

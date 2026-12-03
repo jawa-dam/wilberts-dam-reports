@@ -86,7 +86,7 @@ export const RetireesScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 44,
+            fontSize: 62,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#B8A898",
@@ -97,7 +97,7 @@ export const RetireesScene1: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 56,
+            fontSize: 72,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#F5EDE0",
@@ -122,7 +122,7 @@ export const RetireesScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 28,
+            fontSize: 40,
             color: "#8B7B6B",
             fontFamily: "'Georgia', serif",
             fontStyle: "italic",
@@ -138,7 +138,7 @@ export const RetireesScene1: React.FC = () => {
       <Subtitle
         text="WHAT IF YOUR NEXT CHAPTER CAME WITH A PAYCHECK?"
         startFrame={112}
-        fontSize={35}
+        fontSize={52}
         color="#D4B896"
       />
     </AbsoluteFill>

@@ -99,7 +99,7 @@ export const RetireesScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 22,
+            fontSize: 28,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#8B7B6B",
@@ -110,7 +110,7 @@ export const RetireesScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 48,
+            fontSize: 60,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             background: "linear-gradient(135deg, #C5963A, #D4A84A, #E8C870)",
@@ -124,7 +124,7 @@ export const RetireesScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 20,
+            fontSize: 26,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#B8A898",
@@ -149,7 +149,7 @@ export const RetireesScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 32,
+            fontSize: 42,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#D4B896",
@@ -159,7 +159,7 @@ export const RetireesScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 18,
+            fontSize: 26,
             color: "#8B7B6B",
             fontFamily: "'Georgia', serif",
             marginTop: 6,
@@ -188,7 +188,7 @@ export const RetireesScene6: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 28,
+              fontSize: 36,
               fontWeight: 700,
               fontFamily: "'Georgia', serif",
               color: "#C5963A",
@@ -212,7 +212,7 @@ export const RetireesScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 20,
+            fontSize: 26,
             fontFamily: "'Georgia', serif",
             color: "#D4A84A",
             letterSpacing: 1,
@@ -222,7 +222,7 @@ export const RetireesScene6: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="celebrate" scale={0.5} y={175} />
+      <Wilbert animate="celebrate" scale={0.75} y={0} />
 
       <div
         style={{
@@ -237,7 +237,7 @@ export const RetireesScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 15,
+            fontSize: 22,
             color: "#5B4B3B",
             fontFamily: "'Georgia', serif",
             lineHeight: 1.5,
@@ -254,7 +254,7 @@ export const RetireesScene6: React.FC = () => {
       <Subtitle
         text="YOUR NEXT CHAPTER STARTS HERE. APPLY FREE TODAY."
         startFrame={130}
-        fontSize={33}
+        fontSize={50}
         color="#D4B896"
       />
     </AbsoluteFill>

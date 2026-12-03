@@ -86,7 +86,7 @@ export const ParentsScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 46,
+            fontSize: 62,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#D4A88C",
@@ -97,7 +97,7 @@ export const ParentsScene1: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 58,
+            fontSize: 76,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#FFF0E6",
@@ -124,7 +124,7 @@ export const ParentsScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 28,
+            fontSize: 40,
             color: "#A08878",
             fontFamily: "'Georgia', serif",
             fontStyle: "italic",
@@ -140,7 +140,7 @@ export const ParentsScene1: React.FC = () => {
       <Subtitle
         text="WHAT IF YOU COULD EARN MONEY WITHOUT MISSING A SINGLE MOMENT?"
         startFrame={110}
-        fontSize={34}
+        fontSize={52}
         color="#F0C8A8"
       />
     </AbsoluteFill>

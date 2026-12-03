@@ -101,7 +101,7 @@ export const ParentsScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 26,
+            fontSize: 32,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#A08878",
@@ -112,7 +112,7 @@ export const ParentsScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 58,
+            fontSize: 72,
             fontWeight: 800,
             fontFamily: "'Georgia', serif",
             background: "linear-gradient(135deg, #FFB74D, #FF8A65, #FFD700)",
@@ -126,7 +126,7 @@ export const ParentsScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 22,
+            fontSize: 30,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', sans-serif",
             color: "#A08878",
@@ -154,7 +154,7 @@ export const ParentsScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 32,
+            fontSize: 44,
             fontWeight: 600,
             fontFamily: "'Georgia', serif",
             color: "#FFD700",
@@ -165,7 +165,7 @@ export const ParentsScene6: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="celebrate" scale={0.6} y={100} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       {/* CTA */}
       <div
@@ -188,7 +188,7 @@ export const ParentsScene6: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 34,
+              fontSize: 46,
               fontWeight: 800,
               color: "#1a1210",
               fontFamily: "'Helvetica Neue', sans-serif",
@@ -213,7 +213,7 @@ export const ParentsScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 22,
+            fontSize: 28,
             color: "#A08878",
             fontFamily: "'Courier New', monospace",
             letterSpacing: 1,
@@ -236,7 +236,7 @@ export const ParentsScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 15,
+            fontSize: 22,
             color: "#6B5B4B",
             fontFamily: "'Helvetica Neue', sans-serif",
             lineHeight: 1.5,

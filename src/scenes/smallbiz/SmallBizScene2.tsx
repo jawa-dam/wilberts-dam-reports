@@ -124,7 +124,7 @@ export const SmallBizScene2: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 42,
+            fontSize: 56,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#6B8FA8",
@@ -135,7 +135,7 @@ export const SmallBizScene2: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 52,
+            fontSize: 68,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#E8F0F8",
@@ -149,7 +149,7 @@ export const SmallBizScene2: React.FC = () => {
       <GrowthChart />
       <TrendArrow />
 
-      <Wilbert animate="entrance" entranceDelay={60} scale={0.65} y={180} />
+      <Wilbert animate="entrance" entranceDelay={60} scale={0.85} y={0} />
 
       <Sequence from={25}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.25} />
@@ -158,7 +158,7 @@ export const SmallBizScene2: React.FC = () => {
       <Subtitle
         text="ADD AFFILIATE INCOME TO YOUR BUSINESS — NO INVENTORY, NO STAFF"
         startFrame={90}
-        fontSize={34}
+        fontSize={52}
         color="#A0D8C8"
       />
     </AbsoluteFill>

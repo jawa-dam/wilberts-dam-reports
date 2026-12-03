@@ -70,7 +70,7 @@ const BigCommission: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 170,
+          fontSize: 200,
           fontWeight: 900,
           fontFamily: "'Georgia', serif",
           background: "linear-gradient(135deg, #C5963A, #D4A84A, #E8C870)",
@@ -84,7 +84,7 @@ const BigCommission: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 46,
           fontWeight: 300,
           fontFamily: "'Georgia', serif",
           color: "#D4B896",
@@ -138,7 +138,7 @@ const CompareRow: React.FC<{
     >
       <div
         style={{
-          fontSize: 21,
+          fontSize: 28,
           color: "#8B7B6B",
           fontFamily: "'Georgia', serif",
         }}
@@ -147,7 +147,7 @@ const CompareRow: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 24,
+          fontSize: 32,
           fontWeight: 700,
           color,
           fontFamily: "'Georgia', serif",
@@ -198,7 +198,7 @@ export const RetireesScene4: React.FC = () => {
         y={720}
       />
 
-      <Wilbert animate="celebrate" scale={0.55} y={190} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       <Sequence from={18}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.35} />
@@ -207,7 +207,7 @@ export const RetireesScene4: React.FC = () => {
       <Subtitle
         text="NO CLOCK TO PUNCH. NO MANAGER. JUST HONEST INCOME ON YOUR TERMS."
         startFrame={122}
-        fontSize={33}
+        fontSize={50}
         color="#D4B896"
       />
     </AbsoluteFill>

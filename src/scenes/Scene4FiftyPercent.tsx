@@ -39,7 +39,7 @@ const FiftyPercentGraphic: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 200,
+          fontSize: 240,
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
           background: `linear-gradient(135deg, #FFD700, #FFA500, #FF6B00)`,
@@ -53,7 +53,7 @@ const FiftyPercentGraphic: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 60,
+          fontSize: 80,
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
           color: "#FFD700",
@@ -171,7 +171,7 @@ export const Scene4FiftyPercent: React.FC = () => {
         <FiftyPercentGraphic />
         <FlyingProducts />
 
-        <Wilbert animate="celebrate" scale={0.8} y={150} />
+        <Wilbert animate="celebrate" scale={0.95} y={0} />
       </ScreenShake>
 
       <Sequence from={30}>
@@ -185,7 +185,7 @@ export const Scene4FiftyPercent: React.FC = () => {
       <Subtitle
         text="FIFTY PERCENT COMMISSION ON ELIGIBLE SALES! NOW THAT'S A DAM GOOD FLOW!"
         startFrame={40}
-        fontSize={38}
+        fontSize={54}
       />
     </AbsoluteFill>
   );

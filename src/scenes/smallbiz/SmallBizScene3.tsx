@@ -54,7 +54,7 @@ const StepRow: React.FC<{
       <div>
         <div
           style={{
-            fontSize: 30,
+            fontSize: 38,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#E8F0F8",
@@ -64,7 +64,7 @@ const StepRow: React.FC<{
         </div>
         <div
           style={{
-            fontSize: 20,
+            fontSize: 28,
             color: "#7B9BB8",
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             marginTop: 4,
@@ -108,7 +108,7 @@ export const SmallBizScene3: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 36,
+            fontSize: 50,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#6B8FA8",
@@ -119,7 +119,7 @@ export const SmallBizScene3: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 46,
+            fontSize: 60,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#E8F0F8",
@@ -163,7 +163,7 @@ export const SmallBizScene3: React.FC = () => {
         accent="#FFD700"
       />
 
-      <Wilbert animate="idle" scale={0.5} x={300} y={200} />
+      <Wilbert animate="idle" scale={0.75} x={300} y={0} />
 
       <Sequence from={50}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.15} />
@@ -172,7 +172,7 @@ export const SmallBizScene3: React.FC = () => {
       <Subtitle
         text="NO INVENTORY. NO SHIPPING. NO CUSTOMER SERVICE HEADACHES."
         startFrame={130}
-        fontSize={34}
+        fontSize={52}
         color="#A0C4E8"
       />
     </AbsoluteFill>

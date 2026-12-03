@@ -59,7 +59,7 @@ const ReassuranceCard: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 26,
+          fontSize: 34,
           fontWeight: 600,
           color: "#FFF0E6",
           fontFamily: "'Georgia', serif",
@@ -117,7 +117,7 @@ export const ParentsScene5: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 44,
+            fontSize: 58,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#FFF0E6",
@@ -154,12 +154,12 @@ export const ParentsScene5: React.FC = () => {
         y={724}
       />
 
-      <Wilbert animate="idle" scale={0.48} x={320} y={180} flip />
+      <Wilbert animate="idle" scale={0.7} x={320} y={0} flip />
 
       <Subtitle
         text="NO DAYCARE NEEDED. NO MISSING RECITALS. EARN ON YOUR OWN TIME."
         startFrame={130}
-        fontSize={32}
+        fontSize={50}
         color="#F0C8A8"
       />
     </AbsoluteFill>

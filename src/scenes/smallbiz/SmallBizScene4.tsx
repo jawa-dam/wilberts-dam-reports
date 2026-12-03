@@ -38,7 +38,7 @@ const BigNumber: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 180,
+          fontSize: 200,
           fontWeight: 900,
           fontFamily: "'Helvetica Neue', Arial, sans-serif",
           background: "linear-gradient(135deg, #FFD700, #FFC107, #00C9A7)",
@@ -52,7 +52,7 @@ const BigNumber: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 38,
+          fontSize: 48,
           fontWeight: 300,
           fontFamily: "'Helvetica Neue', Arial, sans-serif",
           color: "#A0D8C8",
@@ -90,7 +90,7 @@ const MarginComparison: React.FC<{
     <div style={{ position: "absolute", top: y, left: 60, right: 60, opacity }}>
       <div
         style={{
-          fontSize: 20,
+          fontSize: 30,
           color: "#7B9BB8",
           fontFamily: "'Helvetica Neue', Arial, sans-serif",
           marginBottom: 6,
@@ -120,7 +120,7 @@ const MarginComparison: React.FC<{
         >
           <span
             style={{
-              fontSize: 16,
+              fontSize: 24,
               fontWeight: 700,
               color: "#FFF",
               fontFamily: "'Helvetica Neue', Arial, sans-serif",
@@ -172,7 +172,7 @@ export const SmallBizScene4: React.FC = () => {
         y={710}
       />
 
-      <Wilbert animate="celebrate" scale={0.55} y={200} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       <Sequence from={15}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.4} />
@@ -181,7 +181,7 @@ export const SmallBizScene4: React.FC = () => {
       <Subtitle
         text="THAT'S NOT A SIDE HUSTLE. THAT'S A REAL REVENUE STREAM."
         startFrame={120}
-        fontSize={34}
+        fontSize={52}
         color="#A0D8C8"
       />
     </AbsoluteFill>
