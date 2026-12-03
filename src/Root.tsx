@@ -3,6 +3,7 @@ import { Episode001 } from "./episodes/Episode001";
 import { Episode001ELI10 } from "./episodes/Episode001ELI10";
 import { Episode001Wonderland } from "./episodes/Episode001Wonderland";
 import { Episode001SmallBiz } from "./episodes/Episode001SmallBiz";
+import { Episode001Parents } from "./episodes/Episode001Parents";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -34,6 +35,14 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Episode001SmallBiz"
         component={Episode001SmallBiz}
+        durationInFrames={1200}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Episode001Parents"
+        component={Episode001Parents}
         durationInFrames={1200}
         fps={30}
         width={1080}
