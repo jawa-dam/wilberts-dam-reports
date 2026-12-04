@@ -55,6 +55,8 @@
     "render:ups:thumbnail": "remotion still Episode001UPS episodes/001-ups/thumbnail.png --frame=640",
     "render:usps": "remotion render Episode001USPS episodes/001-usps/episode-001-usps.mp4",
     "render:usps:thumbnail": "remotion still Episode001USPS episodes/001-usps/thumbnail.png --frame=640",
+    "render:gta6": "remotion render Episode001GTA6 episodes/001-gta6/episode-001-gta6.mp4",
+    "render:gta6:thumbnail": "remotion still Episode001GTA6 episodes/001-gta6/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
