@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilbert's Dam Reports | Y'ALL TOO Affiliate Network Video Series</title>
+  <meta name="description" content="Watch Wilbert the Dam Guide break down the Y'ALL TOO Affiliate Network in animated short videos. 10 remixes for creators, teachers, parents, students, veterans, retirees, freelancers, and small business owners. Earn 50% commission on eligible sales.">
+  <meta name="keywords" content="Y'ALL TOO, affiliate network, affiliate marketing, 50 percent commission, Wilbert Dam Guide, earn money online, side income, creators, teachers, parents, veterans, retirees, freelancers, small business, college students">
+  <meta property="og:title" content="Wilbert's Dam Reports | Y'ALL TOO Affiliate Network">
+  <meta property="og:description" content="Animated video series featuring Wilbert the Dam Guide. Learn how to earn 50% commission on eligible sales with the Y'ALL TOO Affiliate Network.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wilbert's Dam Reports | Y'ALL TOO Affiliate Network">
+  <meta name="twitter:description" content="Animated promo videos for every audience. Earn 50% commission on eligible sales.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background: #0a0e14;
+      color: #e8e0d4;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(180deg, #0d1520 0%, #0a0e14 100%);
+      border-bottom: 1px solid rgba(233, 196, 106, 0.15);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #E9C46A, #F4A261, #E9C46A);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+
+    header .brand {
+      font-size: 1rem;
+      letter-spacing: 6px;
+      color: #8a8070;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #b0a898;
+      line-height: 1.7;
+    }
+
+    .cta-bar {
+      text-align: center;
+      padding: 30px 20px;
+      background: rgba(233, 196, 106, 0.04);
+      border-bottom: 1px solid rgba(233, 196, 106, 0.1);
+    }
+
+    .cta-bar a {
+      display: inline-block;
+      background: linear-gradient(135deg, #E9C46A, #F4A261);
+      color: #0a0e14;
+      font-weight: 800;
+      font-size: 1.1rem;
+      padding: 14px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .cta-bar a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(233, 196, 106, 0.25);
+    }
+
+    .cta-bar .note {
+      font-size: 0.85rem;
+      color: #6a6050;
+      margin-top: 10px;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.6rem;
+      color: #E9C46A;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      font-size: 1rem;
+      color: #8a8070;
+      margin-bottom: 40px;
+    }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 30px;
+    }
+
+    .video-card {
+      background: #12161e;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .video-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .video-card video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      background: #000;
+      display: block;
+      max-height: 500px;
+    }
+
+    .video-card .info {
+      padding: 20px;
+    }
+
+    .video-card .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    .video-card h2 {
+      font-size: 1.25rem;
+      color: #f0e8dc;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .video-card .audience {
+      font-size: 0.85rem;
+      color: #E9C46A;
+      margin-bottom: 10px;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 600;
+    }
+
+    .video-card p {
+      font-size: 0.92rem;
+      color: #9a9080;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      color: #5a5248;
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+
+    footer a {
+      color: #E9C46A;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      .videos { grid-template-columns: 1fr; }
+      .video-card video { max-height: 400px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">The Y'ALL TOO Affiliate Network Presents</div>
+  <h1>Wilbert's Dam Reports</h1>
+  <p>
+    Meet Wilbert the Dam Guide &mdash; your animated host who breaks down the
+    Y'ALL TOO Affiliate Network in 40-second vertical videos. Each episode is
+    remixed for a different audience, from content creators and teachers to
+    veterans and retirees. Earn 50% commission on eligible sales by sharing
+    products you believe in.
+  </p>
+</header>
+
+<div class="cta-bar">
+  <a href="https://payhip.com/auth/register/af6affa00027ddd">Apply for Free &mdash; Earn 50% Commission</a>
+  <div class="note">Approval required. Eligible products only. Terms apply.</div>
+</div>
+
+<main>
+  <h2 class="section-title">Episode 001: All Remixes</h2>
+  <p class="section-subtitle">10 versions, one for every audience. Pick yours and hit play.</p>
+
+  <div class="videos">
+
+    <article class="video-card" id="creator-intervention">
+      <video controls preload="metadata" poster="episodes/001-creator-intervention/thumbnail.png">
+        <source src="episodes/001-creator-intervention/episode-001.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#2A4494;color:#8BB8FF;">Original</span>
+        <h2>The Creator Intervention</h2>
+        <div class="audience">For Content Creators</div>
+        <p>
+          The original Episode 001. Wilbert sounds the creator emergency alarm:
+          you're posting videos all day, but where's the money flowing? A
+          high-energy, game-show-style breakdown of how the Y'ALL TOO Affiliate
+          Network lets creators earn 50% commission on eligible sales just by
+          sharing a link. No more posting for free.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="eli10">
+      <video controls preload="metadata" poster="episodes/001-eli10/thumbnail.png">
+        <source src="episodes/001-eli10/episode-001-eli10.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#0d2a3e;color:#4ECDC4;">Kid-Friendly</span>
+        <h2>The ELI10 Remix</h2>
+        <div class="audience">For Kids &amp; Young Learners (with a grown-up)</div>
+        <p>
+          Affiliate marketing explained like a lemonade stand. Wilbert uses
+          pizza slices and piggy banks to show how sharing a link earns you half
+          of every qualifying sale. Bright teal and green visuals, big readable
+          text, and a reminder to ask a grown-up before signing up. Perfect for
+          families exploring side income together.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="wonderland">
+      <video controls preload="metadata" poster="episodes/001-wonderland/thumbnail.png">
+        <source src="episodes/001-wonderland/episode-001-wonderland.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#1a0a3e;color:#B464F8;">Dreamlike</span>
+        <h2>The Wonderland Remix</h2>
+        <div class="audience">For Adults Without Traditional Employment</div>
+        <p>
+          A dreamy, purple-hued journey for people between chapters. Whether
+          you're job-searching, between gigs, or figuring out your next move,
+          Wilbert shows how affiliate marketing requires no resume, no
+          interview, and no startup cost. Ethereal animations and a calming
+          tone meet real earning potential &mdash; 50% on every eligible sale.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="smallbiz">
+      <video controls preload="metadata" poster="episodes/001-smallbiz/thumbnail.png">
+        <source src="episodes/001-smallbiz/episode-001-smallbiz.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#0a2a3a;color:#38B2AC;">Professional</span>
+        <h2>The Small Business Remix</h2>
+        <div class="audience">For Small Business Owners</div>
+        <p>
+          Navy and teal professionalism for the entrepreneur who already wears
+          ten hats. Wilbert speaks the language of margins and revenue streams,
+          showing how recommending products you already use can become a
+          legitimate income channel. No inventory, no overhead &mdash; just 50%
+          commission on eligible sales added to your bottom line.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="parents">
+      <video controls preload="metadata" poster="episodes/001-parents/thumbnail.png">
+        <source src="episodes/001-parents/episode-001-parents.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#3a1a1a;color:#F4845F;">Warm</span>
+        <h2>The Parents Remix</h2>
+        <div class="audience">For Stay-at-Home Parents</div>
+        <p>
+          Warm coral and peach tones for the parent juggling nap schedules and
+          grocery lists. Wilbert gets it &mdash; your day job is 24/7 and
+          unpaid. This remix shows how sharing a link during those quiet
+          moments can earn real money. No childcare needed, no set hours. Work
+          from the couch while the kids sleep. 50% commission on eligible sales.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="college">
+      <video controls preload="metadata" poster="episodes/001-college/thumbnail.png">
+        <source src="episodes/001-college/episode-001-college.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#111827;color:#8BB8FF;">Campus</span>
+        <h2>The College Students Remix</h2>
+        <div class="audience">For College Students</div>
+        <p>
+          Textbooks cost HOW much?! Wilbert tackles the student debt crisis
+          with vibrant blue and gold energy. Between ramen budgets and
+          part-time jobs that wreck your GPA, there's a better way to earn.
+          Share study resources and tools you actually use, pocket 50% of every
+          qualifying sale. No experience needed &mdash; just a phone and a link.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="retirees">
+      <video controls preload="metadata" poster="episodes/001-retirees/thumbnail.png">
+        <source src="episodes/001-retirees/episode-001-retirees.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#2a1a08;color:#D4A948;">Elegant</span>
+        <h2>The Retirees Remix</h2>
+        <div class="audience">For Retirees</div>
+        <p>
+          Gold and warm cream elegance for those who've earned their rest but
+          aren't done contributing. Wilbert shows how decades of wisdom become
+          your greatest asset. Recommend books, courses, and tools to your
+          community &mdash; earn 50% on eligible sales. No commute, no boss, no
+          schedule. Just share what you know and let the commissions flow.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="veterans">
+      <video controls preload="metadata" poster="episodes/001-veterans/thumbnail.png">
+        <source src="episodes/001-veterans/episode-001-veterans.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#0a1628;color:#C5A55A;">Honor</span>
+        <h2>The Veterans Remix</h2>
+        <div class="audience">For Veterans &amp; Military Families</div>
+        <p>
+          Deep navy and brass for those who served. Wilbert honors the
+          discipline and leadership veterans bring to everything they do.
+          Transitioning to civilian income shouldn't mean starting from zero.
+          Share products you trust with your network, earn 50% commission on
+          qualifying sales. Your service built the skills &mdash; this is the
+          mission.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="freelancers">
+      <video controls preload="metadata" poster="episodes/001-freelancers/thumbnail.png">
+        <source src="episodes/001-freelancers/episode-001-freelancers.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#1a0a2e;color:#A78BFA;">Creative</span>
+        <h2>The Freelancers Remix</h2>
+        <div class="audience">For Freelancers &amp; Gig Workers</div>
+        <p>
+          Purple and cyan for the independent hustler who trades time for
+          money. Wilbert knows the feast-or-famine cycle. Affiliate income
+          doesn't replace your craft &mdash; it supplements it. Share tools and
+          resources you already use in your work, earn 50% on eligible sales
+          while you sleep. Passive income that doesn't require another client.
+        </p>
+      </div>
+    </article>
+
+    <article class="video-card" id="teachers">
+      <video controls preload="metadata" poster="episodes/001-teachers/thumbnail.png">
+        <source src="episodes/001-teachers/episode-001-teachers.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="info">
+        <span class="badge" style="background:#1B4332;color:#E9C46A;">Classroom</span>
+        <h2>The Teachers Remix</h2>
+        <div class="audience">For K-12 Educators</div>
+        <p>
+          Chalkboard green and warm gold for the educators who spend $820 a
+          year of their own money on supplies. Wilbert says enough &mdash; your
+          wallet shouldn't fund the classroom. You already recommend books and
+          resources daily. Now earn 50% commission on eligible sales by sharing
+          a link. No marketing degree needed. 30 seconds is all it takes.
+        </p>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <p>
+    <strong>Wilbert's Dam Reports</strong> &mdash; An animated series by the
+    <a href="https://payhip.com/auth/register/af6affa00027ddd">Y'ALL TOO Affiliate Network</a>
+  </p>
+  <p>
+    50% commission on eligible sales. Approval required. Eligible products only. Terms apply.
+  </p>
+  <p>
+    Built with <a href="https://www.remotion.dev/">Remotion</a> &mdash;
+    React-based programmatic video.
+  </p>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGallery",
+  "name": "Wilbert's Dam Reports - Episode 001",
+  "description": "Animated promotional video series for the Y'ALL TOO Affiliate Network featuring Wilbert the Dam Guide. 10 remixes targeting different audiences including creators, teachers, parents, students, veterans, retirees, freelancers, and small business owners.",
+  "numberOfItems": 10,
+  "publisher": {
+    "@type": "Organization",
+    "name": "Y'ALL TOO Affiliate Network"
+  },
+  "hasPart": [
+    {
+      "@type": "VideoObject",
+      "name": "The Creator Intervention - Episode 001",
+      "description": "High-energy animated video for content creators explaining how the Y'ALL TOO Affiliate Network pays 50% commission on eligible sales.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-creator-intervention/thumbnail.png",
+      "contentUrl": "episodes/001-creator-intervention/episode-001.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The ELI10 Remix - Episode 001",
+      "description": "Kid-friendly animated explainer of affiliate marketing using lemonade stand and pizza analogies. Y'ALL TOO Affiliate Network.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-eli10/thumbnail.png",
+      "contentUrl": "episodes/001-eli10/episode-001-eli10.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Wonderland Remix - Episode 001",
+      "description": "Dreamlike animated video for adults between jobs exploring the Y'ALL TOO Affiliate Network. No resume needed, 50% commission.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-wonderland/thumbnail.png",
+      "contentUrl": "episodes/001-wonderland/episode-001-wonderland.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Small Business Remix - Episode 001",
+      "description": "Professional animated video for small business owners. Add affiliate revenue to your bottom line with Y'ALL TOO.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-smallbiz/thumbnail.png",
+      "contentUrl": "episodes/001-smallbiz/episode-001-smallbiz.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Parents Remix - Episode 001",
+      "description": "Warm animated video for stay-at-home parents. Earn 50% commission on eligible sales from the couch with Y'ALL TOO.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-parents/thumbnail.png",
+      "contentUrl": "episodes/001-parents/episode-001-parents.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The College Students Remix - Episode 001",
+      "description": "Vibrant animated video for college students. Beat textbook debt with 50% affiliate commissions from Y'ALL TOO.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-college/thumbnail.png",
+      "contentUrl": "episodes/001-college/episode-001-college.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Retirees Remix - Episode 001",
+      "description": "Elegant animated video for retirees. Turn your wisdom into income with 50% commission on eligible sales through Y'ALL TOO.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-retirees/thumbnail.png",
+      "contentUrl": "episodes/001-retirees/episode-001-retirees.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Veterans Remix - Episode 001",
+      "description": "Animated video honoring veterans. Use your leadership skills to earn 50% affiliate commissions with Y'ALL TOO.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-veterans/thumbnail.png",
+      "contentUrl": "episodes/001-veterans/episode-001-veterans.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Freelancers Remix - Episode 001",
+      "description": "Animated video for freelancers and gig workers. Break the feast-or-famine cycle with 50% affiliate commissions from Y'ALL TOO.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-freelancers/thumbnail.png",
+      "contentUrl": "episodes/001-freelancers/episode-001-freelancers.mp4"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Teachers Remix - Episode 001",
+      "description": "Animated video for K-12 educators. Stop spending your paycheck on supplies. Earn 50% commission with Y'ALL TOO.",
+      "duration": "PT40S",
+      "thumbnailUrl": "episodes/001-teachers/thumbnail.png",
+      "contentUrl": "episodes/001-teachers/episode-001-teachers.mp4"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
