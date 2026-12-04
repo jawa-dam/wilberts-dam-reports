@@ -33,6 +33,8 @@
     "render:construction:thumbnail": "remotion still Episode001Construction episodes/001-construction/thumbnail.png --frame=640",
     "render:delivery": "remotion render Episode001Delivery episodes/001-delivery/episode-001-delivery.mp4",
     "render:delivery:thumbnail": "remotion still Episode001Delivery episodes/001-delivery/thumbnail.png --frame=640",
+    "render:warehouse": "remotion render Episode001Warehouse episodes/001-warehouse/episode-001-warehouse.mp4",
+    "render:warehouse:thumbnail": "remotion still Episode001Warehouse episodes/001-warehouse/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
