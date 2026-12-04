@@ -49,6 +49,8 @@
     "render:instacart:thumbnail": "remotion still Episode001Instacart episodes/001-instacart/thumbnail.png --frame=640",
     "render:amazon": "remotion render Episode001Amazon episodes/001-amazon/episode-001-amazon.mp4",
     "render:amazon:thumbnail": "remotion still Episode001Amazon episodes/001-amazon/thumbnail.png --frame=640",
+    "render:fedex": "remotion render Episode001FedEx episodes/001-fedex/episode-001-fedex.mp4",
+    "render:fedex:thumbnail": "remotion still Episode001FedEx episodes/001-fedex/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
