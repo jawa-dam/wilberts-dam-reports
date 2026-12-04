@@ -73,7 +73,7 @@ const BigFifty: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 190,
+          fontSize: 200,
           fontWeight: 900,
           fontFamily: "'Helvetica Neue', Arial, sans-serif",
           background: "linear-gradient(135deg, #4A7CFF, #00E676, #FFD600)",
@@ -87,7 +87,7 @@ const BigFifty: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 46,
           fontWeight: 400,
           fontFamily: "'Helvetica Neue', Arial, sans-serif",
           color: "#8BB8FF",
@@ -141,7 +141,7 @@ const CompareCard: React.FC<{
     >
       <div
         style={{
-          fontSize: 21,
+          fontSize: 28,
           color: "#7B8FA8",
           fontFamily: "'Helvetica Neue', sans-serif",
         }}
@@ -150,7 +150,7 @@ const CompareCard: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 24,
+          fontSize: 32,
           fontWeight: 800,
           color,
           fontFamily: "'Helvetica Neue', sans-serif",
@@ -201,7 +201,7 @@ export const CollegeScene4: React.FC = () => {
         y={720}
       />
 
-      <Wilbert animate="celebrate" scale={0.55} y={190} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       <Sequence from={15}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.4} />
@@ -210,7 +210,7 @@ export const CollegeScene4: React.FC = () => {
       <Subtitle
         text="THAT'S 5X MORE THAN MOST PROGRAMS. AND YOU SET YOUR OWN HOURS."
         startFrame={120}
-        fontSize={33}
+        fontSize={50}
         color="#8BB8FF"
       />
     </AbsoluteFill>

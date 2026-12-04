@@ -194,7 +194,7 @@ export const FreelancersScene4: React.FC = () => {
         y={720}
       />
 
-      <Wilbert animate="celebrate" scale={0.55} y={190} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       <Sequence from={18}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.35} />

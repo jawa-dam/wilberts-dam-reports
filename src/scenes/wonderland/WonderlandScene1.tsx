@@ -114,7 +114,7 @@ export const WonderlandScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 52,
+            fontSize: 68,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#C8B8D8",
@@ -126,7 +126,7 @@ export const WonderlandScene1: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 68,
+            fontSize: 82,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#E8D8F8",
@@ -155,7 +155,7 @@ export const WonderlandScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 32,
+            fontSize: 44,
             color: "#9988AA",
             fontFamily: "'Georgia', serif",
             fontStyle: "italic",
@@ -170,7 +170,7 @@ export const WonderlandScene1: React.FC = () => {
       <Subtitle
         text="WHAT IF THERE WAS ANOTHER WAY?"
         startFrame={110}
-        fontSize={40}
+        fontSize={54}
         color="#D8C8E8"
       />
     </AbsoluteFill>

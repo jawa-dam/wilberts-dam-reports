@@ -23,16 +23,16 @@ const LemonadeStand: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 200,
+        top: 160,
         left: "50%",
         transform: `translateX(-50%) scale(${appear})`,
         textAlign: "center",
       }}
     >
-      <div style={{ fontSize: 130 }}>🍋</div>
+      <div style={{ fontSize: 150 }}>🍋</div>
       <div
         style={{
-          fontSize: 42,
+          fontSize: 60,
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
           color: "#FFE66D",
@@ -44,7 +44,7 @@ const LemonadeStand: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 30,
+          fontSize: 44,
           color: "#AAA",
           fontFamily: "'Helvetica Neue', sans-serif",
           marginTop: 5,
@@ -72,7 +72,7 @@ const FreeSignProblem: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 420,
+        top: 440,
         left: "50%",
         transform: `translateX(-50%) scale(${appear}) rotate(${wobble}deg)`,
         textAlign: "center",
@@ -82,7 +82,7 @@ const FreeSignProblem: React.FC = () => {
         style={{
           background: "#FF4444",
           borderRadius: 20,
-          padding: "20px 50px",
+          padding: "24px 55px",
           display: "inline-block",
           border: "4px solid #FF6666",
           boxShadow: "0 8px 30px rgba(255,0,0,0.3)",
@@ -90,7 +90,7 @@ const FreeSignProblem: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 56,
+            fontSize: 76,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#FFF",
@@ -101,7 +101,7 @@ const FreeSignProblem: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 70,
+          fontSize: 80,
           marginTop: 20,
         }}
       >
@@ -109,14 +109,14 @@ const FreeSignProblem: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 32,
+          fontSize: 48,
           color: "#FF8888",
           fontWeight: 700,
           fontFamily: "'Helvetica Neue', sans-serif",
           marginTop: 5,
         }}
       >
-        WAIT... THAT'S NOT RIGHT!
+        {"WAIT... THAT'S NOT RIGHT!"}
       </div>
     </div>
   );
@@ -139,7 +139,7 @@ const CoinAnimation: React.FC = () => {
           position: "absolute",
           left: x,
           top: y,
-          fontSize: 50,
+          fontSize: 60,
           opacity,
           transform: `rotate(${f * 10}deg)`,
         }}
@@ -169,7 +169,7 @@ export const ELI10Scene2: React.FC = () => {
       <CoinAnimation />
       <FreeSignProblem />
 
-      <Wilbert animate="idle" scale={0.65} x={280} y={180} />
+      <Wilbert animate="idle" scale={0.85} x={280} y={0} />
 
       <Sequence from={90}>
         <Audio src={staticFile("audio/sad-violin.mp3")} volume={0.35} />
@@ -178,7 +178,7 @@ export const ELI10Scene2: React.FC = () => {
       <Subtitle
         text="IMAGINE GIVING AWAY LEMONADE FOR FREE... EVERY SINGLE DAY! THAT'S WHAT SOME CREATORS DO!"
         startFrame={60}
-        fontSize={36}
+        fontSize={50}
       />
     </AbsoluteFill>
   );

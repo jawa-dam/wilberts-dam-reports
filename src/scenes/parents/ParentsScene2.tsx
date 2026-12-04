@@ -103,7 +103,7 @@ export const ParentsScene2: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 48,
+            fontSize: 64,
             fontWeight: 600,
             fontFamily: "'Georgia', serif",
             color: "#FFF0E6",
@@ -126,7 +126,7 @@ export const ParentsScene2: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="entrance" entranceDelay={65} scale={0.65} y={180} />
+      <Wilbert animate="entrance" entranceDelay={65} scale={0.85} y={0} />
 
       <Sequence from={25}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.2} />
@@ -135,7 +135,7 @@ export const ParentsScene2: React.FC = () => {
       <Subtitle
         text="EARN FROM HOME. ON YOUR SCHEDULE. AROUND YOUR KIDS."
         startFrame={85}
-        fontSize={36}
+        fontSize={52}
         color="#F0C8A8"
       />
     </AbsoluteFill>

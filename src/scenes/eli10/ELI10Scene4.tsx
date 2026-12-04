@@ -29,16 +29,16 @@ const PizzaAnalogy: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 160,
+        top: 120,
         left: "50%",
         transform: `translateX(-50%) scale(${pizzaScale})`,
         textAlign: "center",
       }}
     >
-      <div style={{ fontSize: 140 }}>🍕</div>
+      <div style={{ fontSize: 160 }}>🍕</div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 52,
           fontWeight: 800,
           color: "#FFE66D",
           fontFamily: "'Helvetica Neue', sans-serif",
@@ -68,7 +68,7 @@ const HalfAndHalf: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 420,
+        top: 400,
         left: "50%",
         transform: "translateX(-50%)",
         display: "flex",
@@ -79,7 +79,7 @@ const HalfAndHalf: React.FC = () => {
       <div style={{ textAlign: "center" }}>
         <div
           style={{
-            fontSize: 90,
+            fontSize: 100,
             transform: `rotate(${-splitApart * 10}deg)`,
           }}
         >
@@ -87,7 +87,7 @@ const HalfAndHalf: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 32,
+            fontSize: 46,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#96E6A1",
@@ -100,7 +100,7 @@ const HalfAndHalf: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 60,
+          fontSize: 84,
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
           color: "#FFD700",
@@ -112,7 +112,7 @@ const HalfAndHalf: React.FC = () => {
       <div style={{ textAlign: "center" }}>
         <div
           style={{
-            fontSize: 90,
+            fontSize: 100,
             transform: `rotate(${splitApart * 10}deg)`,
           }}
         >
@@ -120,7 +120,7 @@ const HalfAndHalf: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 32,
+            fontSize: 46,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#45B7D1",
@@ -153,7 +153,7 @@ const BigFiftyPercent: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 700,
+        top: 680,
         left: "50%",
         transform: `translateX(-50%) scale(${scale})`,
         textAlign: "center",
@@ -161,7 +161,7 @@ const BigFiftyPercent: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 130,
+          fontSize: 180,
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
           background: "linear-gradient(135deg, #FFD700, #FFA500, #FF6B00)",
@@ -175,14 +175,14 @@ const BigFiftyPercent: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 52,
           color: "#FFE66D",
           fontWeight: 700,
           fontFamily: "'Helvetica Neue', sans-serif",
           marginTop: 5,
         }}
       >
-        THAT'S 50% OF EVERY SALE! 🤯
+        {"THAT'S 50% OF EVERY SALE! 🤯"}
       </div>
     </div>
   );
@@ -205,7 +205,7 @@ export const ELI10Scene4: React.FC = () => {
         <PizzaAnalogy />
         <HalfAndHalf />
         <BigFiftyPercent />
-        <Wilbert animate="celebrate" scale={0.7} y={180} />
+        <Wilbert animate="celebrate" scale={0.9} y={0} />
       </ScreenShake>
 
       <Sequence from={85}>
@@ -219,7 +219,7 @@ export const ELI10Scene4: React.FC = () => {
       <Subtitle
         text="IT'S LIKE SPLITTING A PIZZA 50/50! YOU GET HALF OF EVERY SALE!"
         startFrame={55}
-        fontSize={38}
+        fontSize={54}
       />
     </AbsoluteFill>
   );

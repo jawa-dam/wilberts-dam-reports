@@ -86,7 +86,7 @@ export const VeteransScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 42,
+            fontSize: 58,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#8A9BB5",
@@ -97,7 +97,7 @@ export const VeteransScene1: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 54,
+            fontSize: 72,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#E8EDF4",
@@ -122,7 +122,7 @@ export const VeteransScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 27,
+            fontSize: 38,
             color: "#6B7F99",
             fontFamily: "'Georgia', serif",
             fontStyle: "italic",
@@ -138,7 +138,7 @@ export const VeteransScene1: React.FC = () => {
       <Subtitle
         text="YOUR NEXT MISSION COULD PAY BETTER THAN YOUR LAST ONE."
         startFrame={112}
-        fontSize={34}
+        fontSize={50}
         color="#B8945A"
       />
     </AbsoluteFill>

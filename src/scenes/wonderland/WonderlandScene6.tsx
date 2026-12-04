@@ -103,7 +103,7 @@ export const WonderlandScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 28,
+            fontSize: 38,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#B8A8C8",
@@ -114,7 +114,7 @@ export const WonderlandScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 62,
+            fontSize: 82,
             fontWeight: 800,
             fontFamily: "'Georgia', serif",
             background: "linear-gradient(135deg, #FFD700, #E8B4F8, #FFD700)",
@@ -128,7 +128,7 @@ export const WonderlandScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 24,
+            fontSize: 34,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', sans-serif",
             color: "#A898B8",
@@ -156,7 +156,7 @@ export const WonderlandScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 36,
+            fontSize: 50,
             fontWeight: 600,
             fontFamily: "'Georgia', serif",
             color: "#FFE4A0",
@@ -167,7 +167,7 @@ export const WonderlandScene6: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="celebrate" scale={0.65} y={100} />
+      <Wilbert animate="celebrate" scale={0.85} y={0} />
 
       {/* CTA button */}
       <div
@@ -190,7 +190,7 @@ export const WonderlandScene6: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 36,
+              fontSize: 50,
               fontWeight: 800,
               color: "#1a0a2e",
               fontFamily: "'Helvetica Neue', sans-serif",
@@ -215,7 +215,7 @@ export const WonderlandScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 24,
+            fontSize: 32,
             color: "#B8A8D8",
             fontFamily: "'Courier New', monospace",
             letterSpacing: 1,
@@ -238,7 +238,7 @@ export const WonderlandScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 16,
+            fontSize: 24,
             color: "#6B5B7B",
             fontFamily: "'Helvetica Neue', sans-serif",
             lineHeight: 1.5,

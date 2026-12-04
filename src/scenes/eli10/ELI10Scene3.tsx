@@ -29,7 +29,7 @@ const SpecialLink: React.FC = () => {
     <div
       style={{
         position: "absolute",
-        top: 180,
+        top: 140,
         left: "50%",
         transform: `translateX(-50%) scale(${appear})`,
         textAlign: "center",
@@ -37,7 +37,7 @@ const SpecialLink: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 120,
+          fontSize: 130,
           filter: `drop-shadow(0 0 ${30 * glow}px rgba(78,205,196,0.8))`,
         }}
       >
@@ -45,7 +45,7 @@ const SpecialLink: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 50,
+          fontSize: 68,
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
           color: "#4ECDC4",
@@ -87,19 +87,19 @@ const HowItWorks: React.FC = () => {
             key={i}
             style={{
               position: "absolute",
-              top: 440 + i * 90,
+              top: 420 + i * 105,
               left: "50%",
               transform: `translateX(${-50 + (i % 2 === 0 ? -1 : 1) * slideIn * 0.1}%) translateX(${slideIn}px)`,
               opacity,
               display: "flex",
               alignItems: "center",
-              gap: 15,
+              gap: 18,
             }}
           >
-            <div style={{ fontSize: 50 }}>{step.emoji}</div>
+            <div style={{ fontSize: 60 }}>{step.emoji}</div>
             <div
               style={{
-                fontSize: 30,
+                fontSize: 44,
                 fontWeight: 800,
                 color: "#FFF",
                 fontFamily: "'Helvetica Neue', sans-serif",
@@ -130,7 +130,7 @@ const PipeAnimation: React.FC = () => {
       width="1080"
       height="300"
       viewBox="0 0 1080 300"
-      style={{ position: "absolute", top: 850, left: 0 }}
+      style={{ position: "absolute", top: 880, left: 0 }}
     >
       <defs>
         <linearGradient id="pipeGrad" x1="0" y1="0" x2="1" y2="0">
@@ -173,7 +173,7 @@ export const ELI10Scene3: React.FC = () => {
         <WaterParticles count={25} intensity={1.5} color="#4ECDC4" />
       </Sequence>
 
-      <Wilbert animate="bounce" scale={0.65} y={180} x={-200} />
+      <Wilbert animate="bounce" scale={0.85} y={0} x={-220} />
 
       <FlashTransition startFrame={38} color="#4ECDC4" />
 
@@ -184,7 +184,7 @@ export const ELI10Scene3: React.FC = () => {
       <Subtitle
         text="THERE'S A TRICK! YOU GET A SPECIAL LINK. WHEN SOMEONE BUYS THROUGH IT... YOU GET PAID!"
         startFrame={45}
-        fontSize={36}
+        fontSize={50}
       />
     </AbsoluteFill>
   );

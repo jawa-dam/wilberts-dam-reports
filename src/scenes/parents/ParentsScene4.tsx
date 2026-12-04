@@ -72,7 +72,7 @@ const BigCommission: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 170,
+          fontSize: 200,
           fontWeight: 900,
           fontFamily: "'Georgia', serif",
           background: "linear-gradient(135deg, #FFB74D, #FF8A65, #FFD700)",
@@ -86,7 +86,7 @@ const BigCommission: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 48,
           fontWeight: 300,
           fontFamily: "'Georgia', serif",
           color: "#F0C8A8",
@@ -140,7 +140,7 @@ const CompareRow: React.FC<{
     >
       <div
         style={{
-          fontSize: 22,
+          fontSize: 30,
           color: "#B8988A",
           fontFamily: "'Helvetica Neue', sans-serif",
         }}
@@ -149,7 +149,7 @@ const CompareRow: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 26,
+          fontSize: 34,
           fontWeight: 800,
           color,
           fontFamily: "'Georgia', serif",
@@ -200,7 +200,7 @@ export const ParentsScene4: React.FC = () => {
         y={720}
       />
 
-      <Wilbert animate="celebrate" scale={0.55} y={180} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       <Sequence from={15}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.35} />
@@ -209,7 +209,7 @@ export const ParentsScene4: React.FC = () => {
       <Subtitle
         text="HALF OF EVERY SALE. AND YOU NEVER HAVE TO LEAVE THE HOUSE."
         startFrame={120}
-        fontSize={34}
+        fontSize={52}
         color="#F0C8A8"
       />
     </AbsoluteFill>

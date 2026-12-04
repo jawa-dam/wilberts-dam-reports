@@ -74,7 +74,7 @@ const FiftyPercentReveal: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 180,
+          fontSize: 220,
           fontWeight: 900,
           fontFamily: "'Georgia', serif",
           background: "linear-gradient(135deg, #FFD700, #FFC107, #FFB347, #FFD700)",
@@ -88,7 +88,7 @@ const FiftyPercentReveal: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 42,
+          fontSize: 56,
           fontWeight: 300,
           fontFamily: "'Georgia', serif",
           color: "#FFE4A0",
@@ -127,7 +127,7 @@ const ComparisonBar: React.FC<{
     <div style={{ position: "absolute", top: y, left: 60, right: 60, opacity }}>
       <div
         style={{
-          fontSize: 22,
+          fontSize: 32,
           color: "#B8A8C8",
           fontFamily: "'Helvetica Neue', sans-serif",
           marginBottom: 6,
@@ -157,7 +157,7 @@ const ComparisonBar: React.FC<{
         >
           <span
             style={{
-              fontSize: 18,
+              fontSize: 26,
               fontWeight: 700,
               color: "#FFF",
               fontFamily: "'Helvetica Neue', sans-serif",
@@ -205,7 +205,7 @@ export const WonderlandScene4: React.FC = () => {
         y={650}
       />
 
-      <Wilbert animate="celebrate" scale={0.6} y={200} />
+      <Wilbert animate="celebrate" scale={0.85} y={0} />
 
       <Sequence from={20}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.4} />
@@ -214,7 +214,7 @@ export const WonderlandScene4: React.FC = () => {
       <Subtitle
         text="MOST PROGRAMS PAY 5-10%. Y'ALL TOO PAYS 50% ON ELIGIBLE SALES."
         startFrame={100}
-        fontSize={34}
+        fontSize={50}
         color="#FFE4A0"
       />
     </AbsoluteFill>

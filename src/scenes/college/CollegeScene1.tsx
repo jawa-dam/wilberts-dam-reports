@@ -87,7 +87,7 @@ export const CollegeScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 46,
+            fontSize: 62,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#8B9DC3",
@@ -98,7 +98,7 @@ export const CollegeScene1: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 72,
+            fontSize: 90,
             fontWeight: 900,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#FFFFFF",
@@ -123,7 +123,7 @@ export const CollegeScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 28,
+            fontSize: 40,
             color: "#6B7FA0",
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             lineHeight: 1.5,
@@ -138,7 +138,7 @@ export const CollegeScene1: React.FC = () => {
       <Subtitle
         text="WHAT IF YOUR PHONE COULD PAY YOUR BILLS?"
         startFrame={105}
-        fontSize={36}
+        fontSize={52}
         color="#8BB8FF"
       />
     </AbsoluteFill>

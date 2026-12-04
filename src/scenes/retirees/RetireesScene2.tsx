@@ -103,7 +103,7 @@ export const RetireesScene2: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 46,
+            fontSize: 62,
             fontWeight: 600,
             fontFamily: "'Georgia', serif",
             color: "#F5EDE0",
@@ -126,7 +126,7 @@ export const RetireesScene2: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="entrance" entranceDelay={65} scale={0.6} y={200} />
+      <Wilbert animate="entrance" entranceDelay={65} scale={0.8} y={0} />
 
       <Sequence from={25}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.2} />
@@ -135,7 +135,7 @@ export const RetireesScene2: React.FC = () => {
       <Subtitle
         text="RECOMMEND WHAT YOU TRUST. EARN WHEN PEOPLE BUY."
         startFrame={88}
-        fontSize={36}
+        fontSize={52}
         color="#D4B896"
       />
     </AbsoluteFill>

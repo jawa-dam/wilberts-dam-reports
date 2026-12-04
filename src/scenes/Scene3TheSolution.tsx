@@ -176,7 +176,7 @@ const AffiliateLinkIcon: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 52,
           color: "#00D4FF",
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
@@ -212,7 +212,7 @@ export const Scene3TheSolution: React.FC = () => {
 
       <AffiliateLinkIcon />
 
-      <Wilbert animate="bounce" scale={0.75} y={150} x={-180} />
+      <Wilbert animate="bounce" scale={0.9} y={0} x={-180} />
 
       <FlashTransition startFrame={45} color="#00BFFF" />
 
@@ -223,7 +223,7 @@ export const Scene3TheSolution: React.FC = () => {
       <Subtitle
         text="LISTEN UP! SHARE SOMETHING PEOPLE ACTUALLY WANT. GET YOURSELF AN AFFILIATE LINK!"
         startFrame={50}
-        fontSize={36}
+        fontSize={52}
       />
     </AbsoluteFill>
   );

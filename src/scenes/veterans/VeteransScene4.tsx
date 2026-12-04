@@ -70,7 +70,7 @@ const BigCommission: React.FC = () => {
     >
       <div
         style={{
-          fontSize: 170,
+          fontSize: 200,
           fontWeight: 900,
           fontFamily: "'Georgia', serif",
           background: "linear-gradient(135deg, #B8945A, #D4B06A, #E8D088)",
@@ -84,7 +84,7 @@ const BigCommission: React.FC = () => {
       </div>
       <div
         style={{
-          fontSize: 36,
+          fontSize: 46,
           fontWeight: 300,
           fontFamily: "'Georgia', serif",
           color: "#8A9BB5",
@@ -138,7 +138,7 @@ const CompareRow: React.FC<{
     >
       <div
         style={{
-          fontSize: 21,
+          fontSize: 28,
           color: "#6B7F99",
           fontFamily: "'Georgia', serif",
         }}
@@ -147,7 +147,7 @@ const CompareRow: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 24,
+          fontSize: 32,
           fontWeight: 700,
           color,
           fontFamily: "'Georgia', serif",
@@ -198,7 +198,7 @@ export const VeteransScene4: React.FC = () => {
         y={720}
       />
 
-      <Wilbert animate="celebrate" scale={0.55} y={190} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       <Sequence from={18}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.35} />
@@ -207,7 +207,7 @@ export const VeteransScene4: React.FC = () => {
       <Subtitle
         text={"HALF THE SALE. ALL YOURS. NO RANK REQUIRED."}
         startFrame={122}
-        fontSize={33}
+        fontSize={50}
         color="#B8945A"
       />
     </AbsoluteFill>
