@@ -45,6 +45,8 @@
     "render:uber:thumbnail": "remotion still Episode001Uber episodes/001-uber/thumbnail.png --frame=640",
     "render:lyft": "remotion render Episode001Lyft episodes/001-lyft/episode-001-lyft.mp4",
     "render:lyft:thumbnail": "remotion still Episode001Lyft episodes/001-lyft/thumbnail.png --frame=640",
+    "render:instacart": "remotion render Episode001Instacart episodes/001-instacart/episode-001-instacart.mp4",
+    "render:instacart:thumbnail": "remotion still Episode001Instacart episodes/001-instacart/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
