@@ -41,6 +41,8 @@
     "render:restaurant:thumbnail": "remotion still Episode001Restaurant episodes/001-restaurant/thumbnail.png --frame=640",
     "render:doordash": "remotion render Episode001Doordash episodes/001-doordash/episode-001-doordash.mp4",
     "render:doordash:thumbnail": "remotion still Episode001Doordash episodes/001-doordash/thumbnail.png --frame=640",
+    "render:uber": "remotion render Episode001Uber episodes/001-uber/episode-001-uber.mp4",
+    "render:uber:thumbnail": "remotion still Episode001Uber episodes/001-uber/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
