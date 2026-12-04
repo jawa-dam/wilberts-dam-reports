@@ -27,6 +27,8 @@
     "render:teachers:thumbnail": "remotion still Episode001Teachers episodes/001-teachers/thumbnail.png --frame=640",
     "render:nurses": "remotion render Episode001Nurses episodes/001-nurses/episode-001-nurses.mp4",
     "render:nurses:thumbnail": "remotion still Episode001Nurses episodes/001-nurses/thumbnail.png --frame=640",
+    "render:truckers": "remotion render Episode001Truckers episodes/001-truckers/episode-001-truckers.mp4",
+    "render:truckers:thumbnail": "remotion still Episode001Truckers episodes/001-truckers/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
