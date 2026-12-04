@@ -48,14 +48,14 @@ const StepLine: React.FC<{
     >
       <div
         style={{
-          width: 58,
-          height: 58,
+          width: 68,
+          height: 68,
           borderRadius: "50%",
           border: `3px solid ${accent}`,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          fontSize: 26,
+          fontSize: 32,
           fontWeight: 700,
           fontFamily: "'Georgia', serif",
           color: accent,
@@ -67,7 +67,7 @@ const StepLine: React.FC<{
       <div>
         <div
           style={{
-            fontSize: 28,
+            fontSize: 36,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#E8EDF4",
@@ -77,7 +77,7 @@ const StepLine: React.FC<{
         </div>
         <div
           style={{
-            fontSize: 20,
+            fontSize: 26,
             color: "#6B7F99",
             fontFamily: "'Georgia', serif",
             marginTop: 3,
@@ -121,7 +121,7 @@ export const VeteransScene3: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 34,
+            fontSize: 46,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#6B7F99",
@@ -132,7 +132,7 @@ export const VeteransScene3: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 44,
+            fontSize: 56,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#E8EDF4",
@@ -178,7 +178,7 @@ export const VeteransScene3: React.FC = () => {
         accent="#D4B06A"
       />
 
-      <Wilbert animate="idle" scale={0.48} x={310} y={180} />
+      <Wilbert animate="idle" scale={0.7} x={310} y={0} />
 
       <Sequence from={50}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.15} />
@@ -187,7 +187,7 @@ export const VeteransScene3: React.FC = () => {
       <Subtitle
         text="FOUR STEPS. ONE MISSION. EARN ON YOUR TERMS."
         startFrame={132}
-        fontSize={34}
+        fontSize={50}
         color="#B8945A"
       />
     </AbsoluteFill>

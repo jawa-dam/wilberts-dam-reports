@@ -60,7 +60,7 @@ const FearCard: React.FC<{
       <div style={{ position: "relative", display: "inline-block" }}>
         <div
           style={{
-            fontSize: 30,
+            fontSize: 44,
             color: "#8B7898",
             fontFamily: "'Georgia', serif",
             fontStyle: "italic",
@@ -82,7 +82,7 @@ const FearCard: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 28,
+          fontSize: 44,
           fontWeight: 600,
           color: "#E8D8F8",
           fontFamily: "'Georgia', serif",
@@ -170,7 +170,7 @@ export const WonderlandScene5: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 44,
+            fontSize: 60,
             fontWeight: 600,
             fontFamily: "'Georgia', serif",
             color: "#E8D8F8",
@@ -201,12 +201,12 @@ export const WonderlandScene5: React.FC = () => {
         y={800}
       />
 
-      <Wilbert animate="idle" scale={0.5} x={320} y={250} flip />
+      <Wilbert animate="idle" scale={0.75} x={320} y={0} flip />
 
       <Subtitle
         text="NO SKILLS TEST. NO STARTUP FEES. JUST YOU AND YOUR LINK."
         startFrame={130}
-        fontSize={34}
+        fontSize={50}
         color="#D8C8E8"
       />
     </AbsoluteFill>

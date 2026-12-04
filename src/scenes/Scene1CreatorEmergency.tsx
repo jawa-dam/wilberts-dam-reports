@@ -103,7 +103,7 @@ export const Scene1CreatorEmergency: React.FC = () => {
                 top: 200,
                 left: "50%",
                 transform: "translateX(-50%)",
-                fontSize: 120,
+                fontSize: 140,
                 fontWeight: 900,
                 fontFamily: "'Impact', sans-serif",
                 color: "#FF3333",
@@ -131,8 +131,8 @@ export const Scene1CreatorEmergency: React.FC = () => {
           <Wilbert
             animate="entrance"
             entranceDelay={80}
-            scale={0.9}
-            y={100}
+            scale={1.0}
+            y={0}
           />
         </div>
       </ScreenShake>
@@ -147,7 +147,7 @@ export const Scene1CreatorEmergency: React.FC = () => {
       <Subtitle
         text="STOP THE SCROLL! WE HAVE A CREATOR EMERGENCY!"
         startFrame={90}
-        fontSize={42}
+        fontSize={54}
       />
     </AbsoluteFill>
   );

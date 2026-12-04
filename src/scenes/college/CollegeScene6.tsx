@@ -101,7 +101,7 @@ export const CollegeScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 24,
+            fontSize: 28,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#6B7FA0",
@@ -112,7 +112,7 @@ export const CollegeScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 58,
+            fontSize: 60,
             fontWeight: 900,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             background: "linear-gradient(135deg, #4A7CFF, #00E676, #FFD600)",
@@ -126,7 +126,7 @@ export const CollegeScene6: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 20,
+            fontSize: 26,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', sans-serif",
             color: "#6B7FA0",
@@ -154,7 +154,7 @@ export const CollegeScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 32,
+            fontSize: 42,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#FFD600",
@@ -165,7 +165,7 @@ export const CollegeScene6: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="celebrate" scale={0.6} y={100} />
+      <Wilbert animate="celebrate" scale={0.8} y={0} />
 
       {/* CTA */}
       <div
@@ -188,7 +188,7 @@ export const CollegeScene6: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 34,
+              fontSize: 42,
               fontWeight: 900,
               color: "#0a0e1a",
               fontFamily: "'Helvetica Neue', sans-serif",
@@ -213,7 +213,7 @@ export const CollegeScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 22,
+            fontSize: 28,
             color: "#6B7FA0",
             fontFamily: "'Courier New', monospace",
             letterSpacing: 1,
@@ -236,7 +236,7 @@ export const CollegeScene6: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 15,
+            fontSize: 22,
             color: "#3D4F66",
             fontFamily: "'Helvetica Neue', sans-serif",
             lineHeight: 1.5,

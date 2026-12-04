@@ -50,7 +50,7 @@ const ConcernCard: React.FC<{
     >
       <div
         style={{
-          fontSize: 28,
+          fontSize: 36,
           opacity: checkOpacity,
           color: "#5A8A6B",
           flexShrink: 0,
@@ -62,7 +62,7 @@ const ConcernCard: React.FC<{
       <div>
         <div
           style={{
-            fontSize: 23,
+            fontSize: 30,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#6B7F99",
@@ -74,7 +74,7 @@ const ConcernCard: React.FC<{
         </div>
         <div
           style={{
-            fontSize: 26,
+            fontSize: 34,
             fontWeight: 600,
             fontFamily: "'Georgia', serif",
             color: "#E8EDF4",
@@ -120,7 +120,7 @@ export const VeteransScene5: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 38,
+            fontSize: 52,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#6B7F99",
@@ -156,7 +156,7 @@ export const VeteransScene5: React.FC = () => {
         y={790}
       />
 
-      <Wilbert animate="idle" scale={0.42} x={340} y={235} />
+      <Wilbert animate="idle" scale={0.65} x={340} y={0} />
 
       <Sequence from={40}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.12} />
@@ -165,7 +165,7 @@ export const VeteransScene5: React.FC = () => {
       <Subtitle
         text="YOU ADAPTED TO EVERY MISSION. THIS ONE'S EASY."
         startFrame={148}
-        fontSize={33}
+        fontSize={50}
         color="#B8945A"
       />
     </AbsoluteFill>

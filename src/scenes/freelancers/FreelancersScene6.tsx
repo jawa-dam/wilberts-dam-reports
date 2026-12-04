@@ -215,7 +215,7 @@ export const FreelancersScene6: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="celebrate" scale={0.5} y={175} />
+      <Wilbert animate="celebrate" scale={0.75} y={0} />
 
       <div
         style={{

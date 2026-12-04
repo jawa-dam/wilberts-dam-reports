@@ -125,7 +125,7 @@ export const FreelancersScene2: React.FC = () => {
         </div>
       </div>
 
-      <Wilbert animate="entrance" entranceDelay={65} scale={0.6} y={200} />
+      <Wilbert animate="entrance" entranceDelay={65} scale={0.8} y={0} />
 
       <Sequence from={25}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.2} />

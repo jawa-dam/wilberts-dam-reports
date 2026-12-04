@@ -48,14 +48,14 @@ const StepCard: React.FC<{
     >
       <div
         style={{
-          width: 70,
-          height: 70,
+          width: 80,
+          height: 80,
           borderRadius: "50%",
           background: `linear-gradient(135deg, ${accent}, ${accent}88)`,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          fontSize: 32,
+          fontSize: 40,
           fontWeight: 900,
           fontFamily: "'Impact', sans-serif",
           color: "#FFF",
@@ -68,7 +68,7 @@ const StepCard: React.FC<{
       <div>
         <div
           style={{
-            fontSize: 32,
+            fontSize: 44,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#F0E8F8",
@@ -78,7 +78,7 @@ const StepCard: React.FC<{
         </div>
         <div
           style={{
-            fontSize: 22,
+            fontSize: 32,
             color: "#A8A0B8",
             fontFamily: "'Helvetica Neue', sans-serif",
             marginTop: 4,
@@ -136,7 +136,7 @@ export const WonderlandScene3: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 38,
+            fontSize: 52,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#B8A8C8",
@@ -147,7 +147,7 @@ export const WonderlandScene3: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 52,
+            fontSize: 66,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#E8D8F8",
@@ -193,7 +193,7 @@ export const WonderlandScene3: React.FC = () => {
         accent="#FFB347"
       />
 
-      <Wilbert animate="idle" scale={0.55} x={280} y={200} />
+      <Wilbert animate="idle" scale={0.8} x={280} y={0} />
 
       <Sequence from={50}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.2} />
@@ -202,7 +202,7 @@ export const WonderlandScene3: React.FC = () => {
       <Subtitle
         text="NO RÉSUMÉ NEEDED. NO INTERVIEW. JUST SIGN UP AND START SHARING."
         startFrame={120}
-        fontSize={34}
+        fontSize={50}
         color="#D8C8E8"
       />
     </AbsoluteFill>

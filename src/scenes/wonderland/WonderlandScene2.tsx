@@ -107,7 +107,7 @@ const PortalReveal: React.FC = () => {
 
       <div
         style={{
-          fontSize: 44,
+          fontSize: 58,
           fontWeight: 600,
           fontFamily: "'Georgia', serif",
           color: "#E8D4F8",
@@ -124,7 +124,7 @@ const PortalReveal: React.FC = () => {
         <br />
         <span
           style={{
-            fontSize: 56,
+            fontSize: 72,
             fontWeight: 800,
             background: "linear-gradient(135deg, #FFD700, #E8B4F8)",
             WebkitBackgroundClip: "text",
@@ -155,7 +155,7 @@ export const WonderlandScene2: React.FC = () => {
       <MagicParticles />
       <PortalReveal />
 
-      <Wilbert animate="entrance" entranceDelay={70} scale={0.7} y={180} />
+      <Wilbert animate="entrance" entranceDelay={70} scale={0.9} y={0} />
 
       <Sequence from={30}>
         <Audio src={staticFile("audio/hydraulic.mp3")} volume={0.3} />
@@ -164,7 +164,7 @@ export const WonderlandScene2: React.FC = () => {
       <Subtitle
         text="WELCOME TO THE 50% COMMISSION WONDERLAND"
         startFrame={80}
-        fontSize={38}
+        fontSize={52}
         color="#E8D4F8"
       />
     </AbsoluteFill>

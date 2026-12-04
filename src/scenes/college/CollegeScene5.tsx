@@ -59,7 +59,7 @@ const FactChip: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 25,
+          fontSize: 36,
           fontWeight: 600,
           color: "#F0F4FF",
           fontFamily: "'Helvetica Neue', Arial, sans-serif",
@@ -117,7 +117,7 @@ export const CollegeScene5: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 44,
+            fontSize: 58,
             fontWeight: 800,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#F0F4FF",
@@ -158,12 +158,12 @@ export const CollegeScene5: React.FC = () => {
         accent="#FFD600"
       />
 
-      <Wilbert animate="idle" scale={0.48} x={320} y={170} flip />
+      <Wilbert animate="idle" scale={0.7} x={320} y={0} flip />
 
       <Subtitle
         text="WORKS AROUND YOUR SCHEDULE. NOT THE OTHER WAY AROUND."
         startFrame={128}
-        fontSize={33}
+        fontSize={50}
         color="#8BB8FF"
       />
     </AbsoluteFill>

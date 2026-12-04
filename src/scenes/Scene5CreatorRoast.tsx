@@ -61,7 +61,7 @@ const CourtroomBg: React.FC = () => {
             top: 30,
             left: "50%",
             transform: "translateX(-50%)",
-            fontSize: 60,
+            fontSize: 72,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#DAA520",
@@ -136,7 +136,7 @@ const GuiltyStamp: React.FC = () => {
         top: 650,
         left: "50%",
         transform: `translateX(-50%) scale(${scale}) rotate(${rotation}deg)`,
-        fontSize: 72,
+        fontSize: 90,
         fontWeight: 900,
         fontFamily: "'Impact', sans-serif",
         color: "#FF3333",
@@ -162,7 +162,7 @@ export const Scene5CreatorRoast: React.FC = () => {
       <Gavel />
 
       <ScreenShake startFrame={95} intensity={20} duration={15}>
-        <Wilbert animate="slam" entranceDelay={10} scale={0.75} y={150} />
+        <Wilbert animate="slam" entranceDelay={10} scale={0.9} y={0} />
         <GuiltyStamp />
       </ScreenShake>
 
@@ -175,7 +175,7 @@ export const Scene5CreatorRoast: React.FC = () => {
       <Subtitle
         text="YOU CAN TALK ABOUT A TOASTER FOR TWENTY MINUTES... BUT CAN'T SHARE A LINK?! CASE CLOSED!"
         startFrame={40}
-        fontSize={34}
+        fontSize={50}
       />
     </AbsoluteFill>
   );

@@ -81,7 +81,7 @@ const EmptyWallet: React.FC = () => {
       {walletOpen > 0.5 && (
         <div
           style={{
-            fontSize: 48,
+            fontSize: 68,
             color: "#FF6B6B",
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
@@ -144,7 +144,7 @@ export const Scene2UnpaidContent: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 36,
+              fontSize: 50,
               color: "#888",
               fontFamily: "'Helvetica Neue', sans-serif",
               fontWeight: 600,
@@ -154,7 +154,7 @@ export const Scene2UnpaidContent: React.FC = () => {
           </div>
           <div
             style={{
-              fontSize: 90,
+              fontSize: 110,
               color: "#00FF88",
               fontWeight: 900,
               fontFamily: "'Impact', sans-serif",
@@ -174,9 +174,9 @@ export const Scene2UnpaidContent: React.FC = () => {
 
       <Wilbert
         animate="idle"
-        scale={0.7}
+        scale={0.9}
         x={250}
-        y={150}
+        y={0}
       />
 
       {frame >= 80 && (
@@ -206,7 +206,7 @@ export const Scene2UnpaidContent: React.FC = () => {
       <Subtitle
         text="YOU'RE MAKING VIDEOS ALL DAY... BUT WHERE'S THAT MONEY FLOWING?!"
         startFrame={70}
-        fontSize={38}
+        fontSize={52}
       />
     </AbsoluteFill>
   );

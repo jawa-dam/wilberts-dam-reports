@@ -111,7 +111,7 @@ const EndCard: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 90,
+            fontSize: 110,
             fontWeight: 900,
             fontFamily: "'Impact', 'Arial Black', sans-serif",
             background: "linear-gradient(135deg, #00D4FF, #00FF88, #FFD700)",
@@ -125,7 +125,7 @@ const EndCard: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 36,
+            fontSize: 46,
             fontWeight: 700,
             color: "#AAC8E8",
             fontFamily: "'Helvetica Neue', sans-serif",
@@ -147,7 +147,7 @@ const EndCard: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 72,
+            fontSize: 90,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             color: "#FFD700",
@@ -158,7 +158,7 @@ const EndCard: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 32,
+            fontSize: 42,
             color: "#CCDDEE",
             fontFamily: "'Helvetica Neue', sans-serif",
             fontWeight: 500,
@@ -179,7 +179,7 @@ const EndCard: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 36,
+            fontSize: 48,
             color: "#88CCFF",
             fontFamily: "'Helvetica Neue', sans-serif",
             fontWeight: 600,
@@ -208,7 +208,7 @@ const EndCard: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 42,
+              fontSize: 56,
               fontWeight: 900,
               color: "#FFFFFF",
               fontFamily: "'Impact', sans-serif",
@@ -220,7 +220,7 @@ const EndCard: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 22,
+            fontSize: 30,
             color: "#88AACC",
             marginTop: 20,
             fontFamily: "'Helvetica Neue', sans-serif",
@@ -243,7 +243,7 @@ const EndCard: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 18,
+            fontSize: 24,
             color: "#667788",
             fontFamily: "'Helvetica Neue', sans-serif",
             lineHeight: 1.5,
@@ -273,7 +273,7 @@ export const Scene6DamFinale: React.FC = () => {
       <WaterStreams />
 
       <ScreenShake startFrame={15} intensity={8} duration={20}>
-        <Wilbert animate="celebrate" scale={0.85} y={100} />
+        <Wilbert animate="celebrate" scale={1.0} y={0} />
       </ScreenShake>
 
       <WaterParticles count={60} startFrame={10} intensity={2} color="#00BFFF" />
@@ -288,7 +288,7 @@ export const Scene6DamFinale: React.FC = () => {
         <Subtitle
           text="CREATORS! STOP POSTING FOR NOTHING. APPLY TO Y'ALL TOO! LET'S GET THIS DAM FLOWING!"
           startFrame={20}
-          fontSize={36}
+          fontSize={52}
         />
       )}
 

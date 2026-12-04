@@ -72,8 +72,8 @@ const BouncingEmojis: React.FC = () => {
             style={{
               position: "absolute",
               left: x,
-              top: 500 + bounce,
-              fontSize: 80,
+              top: 450 + bounce,
+              fontSize: 90,
               opacity,
               transform: `rotate(${Math.sin(f * 0.1) * 15}deg)`,
             }}
@@ -111,7 +111,7 @@ export const ELI10Scene1: React.FC = () => {
       <div
         style={{
           position: "absolute",
-          top: 150,
+          top: 120,
           left: 0,
           right: 0,
           textAlign: "center",
@@ -120,7 +120,7 @@ export const ELI10Scene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 80,
+            fontSize: 105,
             fontWeight: 900,
             fontFamily: "'Impact', sans-serif",
             background: "linear-gradient(135deg, #FF6B6B, #FFE66D, #4ECDC4)",
@@ -146,7 +146,7 @@ export const ELI10Scene1: React.FC = () => {
           <WaterParticles count={30} intensity={2} color="#4ECDC4" />
         </Sequence>
 
-        <Wilbert animate="entrance" entranceDelay={65} scale={0.85} y={120} />
+        <Wilbert animate="entrance" entranceDelay={65} scale={0.95} y={0} />
       </ScreenShake>
 
       <FlashTransition startFrame={68} color="#4ECDC4" />
@@ -158,7 +158,7 @@ export const ELI10Scene1: React.FC = () => {
       <Subtitle
         text="HEY! YOU KNOW THOSE COOL VIDEOS PEOPLE MAKE ONLINE?"
         startFrame={80}
-        fontSize={42}
+        fontSize={54}
       />
     </AbsoluteFill>
   );

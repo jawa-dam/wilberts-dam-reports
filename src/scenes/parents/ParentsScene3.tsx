@@ -58,7 +58,7 @@ const StepBubble: React.FC<{
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          fontSize: 28,
+          fontSize: 34,
           fontWeight: 900,
           fontFamily: "'Georgia', serif",
           color: "#FFF",
@@ -71,7 +71,7 @@ const StepBubble: React.FC<{
       <div>
         <div
           style={{
-            fontSize: 28,
+            fontSize: 36,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#FFF0E6",
@@ -81,7 +81,7 @@ const StepBubble: React.FC<{
         </div>
         <div
           style={{
-            fontSize: 20,
+            fontSize: 28,
             color: "#B8988A",
             fontFamily: "'Helvetica Neue', sans-serif",
             marginTop: 3,
@@ -125,7 +125,7 @@ export const ParentsScene3: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 34,
+            fontSize: 48,
             fontWeight: 300,
             fontFamily: "'Georgia', serif",
             color: "#B8988A",
@@ -136,7 +136,7 @@ export const ParentsScene3: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 46,
+            fontSize: 60,
             fontWeight: 700,
             fontFamily: "'Georgia', serif",
             color: "#FFF0E6",
@@ -182,7 +182,7 @@ export const ParentsScene3: React.FC = () => {
         accent="#FFD700"
       />
 
-      <Wilbert animate="idle" scale={0.5} x={300} y={180} />
+      <Wilbert animate="idle" scale={0.75} x={300} y={0} />
 
       <Sequence from={50}>
         <Audio src={staticFile("audio/impact.mp3")} volume={0.15} />
@@ -191,7 +191,7 @@ export const ParentsScene3: React.FC = () => {
       <Subtitle
         text="NO BOSS. NO SCHEDULE. NO COMMUTE. JUST YOUR PHONE AND A FEW MINUTES."
         startFrame={130}
-        fontSize={32}
+        fontSize={50}
         color="#F0C8A8"
       />
     </AbsoluteFill>

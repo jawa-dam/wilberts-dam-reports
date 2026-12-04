@@ -23,6 +23,8 @@
     "render:veterans:thumbnail": "remotion still Episode001Veterans episodes/001-veterans/thumbnail.png --frame=640",
     "render:freelancers": "remotion render Episode001Freelancers episodes/001-freelancers/episode-001-freelancers.mp4",
     "render:freelancers:thumbnail": "remotion still Episode001Freelancers episodes/001-freelancers/thumbnail.png --frame=640",
+    "render:teachers": "remotion render Episode001Teachers episodes/001-teachers/episode-001-teachers.mp4",
+    "render:teachers:thumbnail": "remotion still Episode001Teachers episodes/001-teachers/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {

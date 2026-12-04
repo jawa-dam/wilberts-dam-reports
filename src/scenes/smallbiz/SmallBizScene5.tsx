@@ -60,7 +60,7 @@ const BenefitCard: React.FC<{
       </div>
       <div
         style={{
-          fontSize: 28,
+          fontSize: 36,
           fontWeight: 600,
           color: "#E8F0F8",
           fontFamily: "'Helvetica Neue', Arial, sans-serif",
@@ -118,7 +118,7 @@ export const SmallBizScene5: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 44,
+            fontSize: 58,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#E8F0F8",
@@ -155,12 +155,12 @@ export const SmallBizScene5: React.FC = () => {
         y={740}
       />
 
-      <Wilbert animate="idle" scale={0.5} x={320} y={180} flip />
+      <Wilbert animate="idle" scale={0.75} x={320} y={0} flip />
 
       <Subtitle
         text="YOUR BUSINESS ALREADY HAS CUSTOMERS. NOW EARN MORE FROM WHAT YOU RECOMMEND."
         startFrame={130}
-        fontSize={32}
+        fontSize={50}
         color="#A0C4E8"
       />
     </AbsoluteFill>

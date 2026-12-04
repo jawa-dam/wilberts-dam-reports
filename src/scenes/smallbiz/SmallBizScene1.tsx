@@ -87,7 +87,7 @@ export const SmallBizScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 48,
+            fontSize: 64,
             fontWeight: 300,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#8BA4BE",
@@ -98,7 +98,7 @@ export const SmallBizScene1: React.FC = () => {
         </div>
         <div
           style={{
-            fontSize: 62,
+            fontSize: 78,
             fontWeight: 700,
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             color: "#E8F0F8",
@@ -123,7 +123,7 @@ export const SmallBizScene1: React.FC = () => {
       >
         <div
           style={{
-            fontSize: 30,
+            fontSize: 42,
             color: "#6B8099",
             fontFamily: "'Helvetica Neue', Arial, sans-serif",
             lineHeight: 1.5,
@@ -138,7 +138,7 @@ export const SmallBizScene1: React.FC = () => {
       <Subtitle
         text="WHAT IF THERE WAS A WAY TO ADD REVENUE WITHOUT ADDING OVERHEAD?"
         startFrame={110}
-        fontSize={34}
+        fontSize={52}
         color="#A0C4E8"
       />
     </AbsoluteFill>
