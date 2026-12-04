@@ -37,6 +37,10 @@
     "render:warehouse:thumbnail": "remotion still Episode001Warehouse episodes/001-warehouse/thumbnail.png --frame=640",
     "render:retail": "remotion render Episode001Retail episodes/001-retail/episode-001-retail.mp4",
     "render:retail:thumbnail": "remotion still Episode001Retail episodes/001-retail/thumbnail.png --frame=640",
+    "render:restaurant": "remotion render Episode001Restaurant episodes/001-restaurant/episode-001-restaurant.mp4",
+    "render:restaurant:thumbnail": "remotion still Episode001Restaurant episodes/001-restaurant/thumbnail.png --frame=640",
+    "render:doordash": "remotion render Episode001Doordash episodes/001-doordash/episode-001-doordash.mp4",
+    "render:doordash:thumbnail": "remotion still Episode001Doordash episodes/001-doordash/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
