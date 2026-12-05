@@ -26,6 +26,7 @@ import { Episode001UPS } from "./episodes/Episode001UPS";
 import { Episode001USPS } from "./episodes/Episode001USPS";
 import { Episode001GTA6 } from "./episodes/Episode001GTA6";
 import { Episode001FIFA } from "./episodes/Episode001FIFA";
+import { Episode001NBA } from "./episodes/Episode001NBA";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -241,6 +242,14 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Episode001FIFA"
         component={Episode001FIFA}
+        durationInFrames={1200}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Episode001NBA"
+        component={Episode001NBA}
         durationInFrames={1200}
         fps={30}
         width={1080}
