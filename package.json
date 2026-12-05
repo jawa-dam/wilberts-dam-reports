@@ -57,6 +57,8 @@
     "render:usps:thumbnail": "remotion still Episode001USPS episodes/001-usps/thumbnail.png --frame=640",
     "render:gta6": "remotion render Episode001GTA6 episodes/001-gta6/episode-001-gta6.mp4",
     "render:gta6:thumbnail": "remotion still Episode001GTA6 episodes/001-gta6/thumbnail.png --frame=640",
+    "render:fifa": "remotion render Episode001FIFA episodes/001-fifa/episode-001-fifa.mp4",
+    "render:fifa:thumbnail": "remotion still Episode001FIFA episodes/001-fifa/thumbnail.png --frame=640",
     "build": "npm run render"
   },
   "dependencies": {
